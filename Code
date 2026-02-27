@@ -1,0 +1,22 @@
+first_name = 'Abdelaziz'
+last_name = 'Elfoqahy'
+full_name = first_name + ' ' + last_name
+age = 25
+address = '345 E Main St'
+address += ', Apartment 6R'
+position = 'AI Engineer'
+experience_years = 5
+salary = 150000
+employee_code = 'AI_2026_AE_0075'
+department = employee_code[:2]
+employee_initials = employee_code[8:10]
+year_hired = employee_code[3:7]
+employee_number = employee_code[11:]
+employee_info = f'''Employee: {full_name}
+Age: {age}
+Address: {address}
+Position: {position}
+Years of experience: {experience_years}
+Salary: ${salary}
+ID = Department: {department} | Year: {year_hired} | Intials: {employee_initials} | Number: {employee_number}'''
+print(employee_info)
